@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aftermath • Living Diorama IV</title>
+<style>
+*{box-sizing:border-box}body{height:100vh;margin:0;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,var(--center,#526d83) 0%,var(--horizon,#223848) 42%,#091320 79%,#060b12);color:#f1f0e8;font:11px monospace;letter-spacing:2px}body:after{content:"";position:fixed;inset:0;background-image:var(--grain);opacity:.018;pointer-events:none}.clean :is(header,footer,nav,aside,section){display:none}body:before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 43% 20%,#ceebff,transparent 70%);opacity:var(--sky,0)}canvas{width:100%;height:100%;position:fixed;inset:0;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+header,footer,aside,#status{position:fixed;pointer-events:none}header{left:4%;top:6%}b{color:#ffc077;font-weight:normal}h1{font:900 clamp(25px,3vw,52px)/1 Arial,sans-serif;letter-spacing:-.055em;margin:10px 0}header div,footer{color:#bfccd3;letter-spacing:1px}aside{right:4%;top:6%;font-size:10px}aside:before{content:"";display:inline-block;width:6px;height:6px;background:#ffa754;border-radius:50%;margin-right:9px;box-shadow:0 0 9px #ffb15d}footer{left:4%;bottom:6%;font-size:10px}nav{position:fixed;right:4%;bottom:5%;display:flex;border:1px solid #bacad045;border-radius:30px;background:#101922b0;padding:4px}button{background:none;color:white;border:none;border-radius:24px;width:44px;height:40px;display:grid;place-items:center;cursor:pointer}nav button{touch-action:none;user-select:none}button.active{color:#ffbd73;background:#ffb25226}button:hover{background:#ffffff20}svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}#status{top:50%;width:100%;text-align:center}
+@media(max-width:810px){footer,aside{display:none}nav{right:50%;transform:translateX(50%)}}
+section{position:fixed;right:4%;top:10%;display:flex;gap:7px}
+select{background:#101922d9;color:#f5f4eb;border:1px solid #afc4cf55;padding:8px 10px;border-radius:20px;font:12px system-ui;cursor:pointer}
+#district{font:13px system-ui;letter-spacing:2px}#cruise{width:56px;font:13px system-ui}
+@media(max-width:810px){section{top:max(122px,17%);left:4%;right:auto}nav button{width:min(39px,12vw)}header{top:4%}nav{bottom:3%}}
+@media(max-height:560px){section{top:5%;left:auto;right:3%}aside,footer{display:none}}
+</style>
+<div id="status">ASSEMBLING BLOCK 07 …</div>
+<header><b>/// &nbsp; LIVING DIORAMA &nbsp; IV</b><h1>AFTERMATH</h1><div><span id="district">旧城废墟 / 0 m</span></div></header>
+<aside id="backend"></aside>
+<footer>W / S 行驶 &nbsp; · &nbsp; M 声音 &nbsp; · &nbsp; H 隐藏界面</footer>
+<section><select id="weather" aria-label="天气"><option value="auto">自动天气</option><option value="0">暴雨夜</option><option value="1">晨雾</option><option value="2">风雪</option><option value="3">黄昏</option><option value="4">雨后晴天</option></select><select id="lens" aria-label="视角"><option value="free">自由视角</option><option value="film">电影环绕</option><option value="track">贴地跟拍</option><option value="macro">履带微距</option><option value="air">高空俯视</option></select></section>
+<nav><button id="cruise" title="自动巡航">巡航</button><button id="forward" title="按住前进 (W)"></button><button id="reverse" title="按住倒车 (S)"></button><button title="Pause" id="pause"></button><button title="Enable audio" id="sound"></button><button title="重置视角" id="reset"></button><button title="全屏" id="full"></button></nav>
+<script type="module">BUNDLE</script></html>
